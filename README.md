@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&text=YOUR+NAME&fontSize=50&animation=fadeIn)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&text=ramy+tlb&fontSize=50&animation=fadeIn)
 
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=F7B93E&center=true&width=500&lines=Hello+there;I+love+coding;Welcome+to+my+profile)
 
