@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ramytlb/ramytlb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&text=YOUR+NAME&fontSize=50&animation=fadeIn)
 
-Here are some ideas to get you started:
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=F7B93E&center=true&width=500&lines=Hello+there;I+love+coding;Welcome+to+my+profile)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="arthur.gif" width="300" alt="Arthur Morgan">
+
+![skills](https://skillicons.dev/icons?i=html,css,js,python,git)
+
+![stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical)
+
+</div>
