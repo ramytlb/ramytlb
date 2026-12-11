@@ -8,6 +8,6 @@
 
 ![skills](https://skillicons.dev/icons?i=html,css,js,python,git)
 
-![stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical)
+
 
 </div>
