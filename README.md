@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=200&text=ramytlb&fontSize=50&fontColor=ffffff)
+<img src="banner.gif" width="100%" alt="banner">
 
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=8A2BE2&center=true&width=600&lines=Revenge+is+a+fool%27s+game&v=4)
 
