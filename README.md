@@ -1,13 +1,11 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&text=ramy+tlb&fontSize=50&animation=fadeIn)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=200&text=ramytlb&fontSize=50&fontColor=ffffff)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=F7B93E&center=true&width=600&lines=Revenge+is+a+fool%27s+game&v=3)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=8A2BE2&center=true&width=600&lines=Revenge+is+a+fool%27s+game&v=4)
 
 <img src="arthur.gif" width="300" alt="Arthur Morgan">
 
 ![skills](https://skillicons.dev/icons?i=html,css,js,python,git)
-
-
 
 </div>
